@@ -2,7 +2,7 @@
 
 Power BI catalogue dashboard by Fady Tarek.
 
-![Dashboard preview](https://ft16.github.io/fadyportfolio/assets/title-catalogue-by-country.png)
+![Dashboard preview](images/dashboard.png)
 
 ## Key findings
 
